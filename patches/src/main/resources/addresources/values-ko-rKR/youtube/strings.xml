@@ -715,7 +715,7 @@ Discord 계정으로 로그인해야 합니다"</string>
   <string name="morphe_action_button_subscribers">구독자 %s명</string>
   <string name="morphe_action_button_subscribers_one">구독자 %s명</string>
   <string name="morphe_portrait_subscribers_suffix_title">구독자 접미사 표시</string>
-  <string name="morphe_portrait_subscribers_suffix_summary">구독자 수 뒤에 \'구독자\'라는 단어를 추가합니다. 예: 1.25M subscribers</string>
+  <string name="morphe_portrait_subscribers_suffix_summary">구독자 수 뒤에 \'구독자\'라는 단어를 추가합니다. 예: 1.25M 구독자</string>
   <string name="morphe_portrait_single_row_title">세로 모드 버튼을 한 줄로 유지</string>
   <string name="morphe_portrait_single_row_summary">클래식 한 줄 비디오 작업 표시줄 레이아웃을 사용하여 채널 아바타, 구독 버튼 또는 종 모양 아이콘, 작업 버튼을 하나의 스크롤 가능한 줄에 표시합니다. 구독자 수는 구독 버튼 또는 종 모양 아이콘 아래에 표시됩니다</string>
   <string name="morphe_compact_portrait_single_row_title">한 줄 간격 줄이기</string>
@@ -1402,6 +1402,7 @@ DeArrow 썸네일이 없는 동영상에는 원본 썸네일 또는 동영상에
 • Shorts에서 리믹스 버튼과 사운드 버튼을 사용할 수 없습니다
 • '동영상 더보기' 오버레이가 표시되지 않을 수 있습니다
 • 접히지 않은 이전 동영상 작업 버튼바가 표시됩니다
+• 플라이아웃 메뉴 항목이 올바르게 작동하지 않을 수 있습니다
 
 오토모티브 레이아웃
 • 피드가 주제 및 채널별로 구성됩니다
@@ -2652,11 +2653,21 @@ DeArrow 썸네일이 없는 동영상에는 원본 썸네일 또는 동영상에
   <string name="morphe_spoof_video_streams_about_sign_in_to_vr_required">• Android VR에 로그인해야 합니다</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• 일부 동영상의 최대 화질이 720p로 제한될 수 있습니다</string>
-  <string name="morphe_spoof_video_streams_av1_title">\'Android VR\' / \'visionOS\' AV1 허용</string>
-  <string name="morphe_spoof_video_streams_av1_summary">\'Android VR\' / \'visionOS\' 클라이언트를 사용할 경우에 AV1 디코딩을 허용합니다\n\n하드웨어 AV1 디코딩이 지원되지 않는 기기에서 소프트웨어 AV1 디코딩이 사용될 수 있습니다</string>
+  <string name="morphe_spoof_video_streams_av1_title">\'Android VR\' / \'visionOS\' AV1 허용하기</string>
+  <string name="morphe_spoof_video_streams_av1_summary">\'Android VR\' / \'visionOS\' 클라이언트를 사용할 경우에 AV1 디코딩을 허용합니다</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"이 설정을 활성화하면, 소프트웨어 AV1 디코딩이 사용될 수 있습니다
 
 AV1이 사용된 동영상 재생이 끊기거나 프레임이 손실될 수 있습니다"</string>
+  <string name="morphe_allow_software_av1_decoding_title">소프트웨어 AV1 디코딩 허용</string>
+  <string name="morphe_allow_software_av1_decoding_summary">기기에 하드웨어 AV1 디코더가 없는 경우 프로세서를 사용하여 AV1을 디코딩합니다. 배터리 수명이 매우 짧아질 수 있습니다. \'비디오 코덱\'이 \'기본값\'으로 설정되어 있어야 함</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"경고: 배터리 수명이 훨씬 짧아질 수 있습니다
+
+소프트웨어 AV1 디코딩은 전체 비디오에 프로세서를 사용합니다:
+• 배터리가 더 빨리 소모됩니다
+• 기기가 과열되어 속도가 느려질 수 있습니다
+• 재생 중 끊김, 프레임 드롭 또는 멈춤 현상이 발생할 수 있습니다
+
+이러한 문제를 수용하는 경우에만 이 설정을 켜십시오. 문제가 발생하면 이 설정을 끄십시오"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">플레이어 자바스크립트 변형</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">전문 통계에 속이기 정보 표시하기</string>
   <!-- misc.whitelist.channelWhitelistPatch -->
@@ -3087,7 +3098,7 @@ Yandex는 번역하는 각 동영상의 링크와 제목, 그리고 IP 주소를
   <string name="morphe_opacity_summary">투명도를 설정할 수 있습니다 (0: 투명, 100: 불투명)</string>
   <string name="morphe_portrait">세로 모드</string>
   <string name="morphe_queue_title">현재 재생목록</string>
-  <string name="morphe_queue_add_to_queue">패치 목록에 추가</string>
+  <string name="morphe_queue_add_to_queue">대기열에 추가</string>
   <string name="morphe_queue_added">대기열에 추가되었습니다</string>
   <string name="morphe_queue_play_last">현재 재생목록의 마지막으로 재생</string>
   <string name="morphe_queue_play_next">현재 재생목록에서 다음 순서로 재생</string>

@@ -2652,10 +2652,20 @@ As jy hierdie probleme opmerk, skakel hierdie instelling af"</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• Kwaliteit kan beperk wees tot 720p</string>
   <string name="morphe_spoof_video_streams_av1_title">Laat \'Android VR\' / \'visionOS\' AV1 toe</string>
-  <string name="morphe_spoof_video_streams_av1_summary">Laat sagteware AV1-dekodering toe wanneer die \'Android VR\' / \'visionOS\'-kliënt gebruik word</string>
+  <string name="morphe_spoof_video_streams_av1_summary">Laat sagsware AV1-dekodering toe wanneer die \'Android VR\' / \'visionOS\'-kliënt gebruik word</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Aktivering van hierdie instelling mag sagteware-AV1-dekodering gebruik.
 
 Video-afspeeling met AV1 kan hakkel of rame laat val"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Laat sagsware AV1-dekodering toe</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Gebruik die verwerker om AV1 te dekodeer as die toestel geen hardeware AV1-dekodeerder het nie. Batteryvoortduring mag baie swak wees. Vereis dat \'Videokodek\' op \'Standaard\' gestel is</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Waarskuwing: Batterylewe kan baie swakker wees
+
+Sagteware AV1-dekodering gebruik die verwerker vir die hele video:
+• Jou battery sal vinniger opraak
+• Toestel kan oorverhit en stadiger word
+• Terugspeel kan hakkel, raampies verloor of vries
+
+Skakel dit slegs aan as jy hierdie probleme aanvaar. As jy dit opmerk, skakel hierdie instelling af"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Speler JavaScript variant</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Wys vervalsing in \'Statistieke vir nerds\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

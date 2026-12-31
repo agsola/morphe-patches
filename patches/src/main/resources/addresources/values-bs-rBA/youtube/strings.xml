@@ -2653,9 +2653,19 @@ Ako primijetite ove probleme, isključite ovu postavku"</string>
   <string name="morphe_spoof_video_streams_about_720p_max">• Kvaliteta može biti ograničena na 720p</string>
   <string name="morphe_spoof_video_streams_av1_title">Dozvoli \'Android VR\' / \'visionOS\' AV1</string>
   <string name="morphe_spoof_video_streams_av1_summary">Omogućava softversko AV1 dekodiranje pri korištenju \'Android VR\' / \'visionOS\' klijenta</string>
-  <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Omogućavanjem ove postavke može se koristiti softversko AV1 dekodiranje.
+  <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Omogućavanje ove postavke može koristiti softversko AV1 dekodiranje.
 
-Reprodukcija videa sa AV1-om može kočiti ili gubiti sličice"</string>
+Reprodukcija videa s AV1-om može kočiti ili gubiti okvire"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Dozvoli softversko AV1 dekodiranje</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Koristi procesor za dekodiranje AV1-a ako uređaj nema hardverski AV1 dekoder. Trajanje baterije može biti veoma loše. Zahtijeva da \'Video kodek\' bude postavljen na \'Zadano\'</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Upozorenje: Trajanje baterije može biti znatno kraće
+
+Softversko AV1 dekodiranje koristi procesor za cijeli video:
+• Baterija će se brže trošiti
+• Uređaj se može pregrijati i usporiti
+• Reprodukcija može kočkati, gubiti frejmove ili se zamrznuti
+
+Uključite ovo samo ako prihvaćate ove probleme. Ako ih primijetite, isključite ovu postavku"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">JavaScript varijanta plejera</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Prikaži simulaciju u \'Statistici za programere\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

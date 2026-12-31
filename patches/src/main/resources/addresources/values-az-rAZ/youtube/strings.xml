@@ -2656,6 +2656,16 @@ Bu problemləri müşahidə etsəniz, bu tənzimləməni söndürün"</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Bu tənzimləməni aktivləşdirmək proqram təminatlı AV1 kodlayıcı istifadə edə bilər.
 
 Video oynatma AV1 ilə ilişə bilər və ya kadrlar buraxıla bilər"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Proqram təminatı vasitəsilə AV1 dekodlaşdırmasına icazə verin</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Cihazda aparat AV1 dekoderi yoxdursa, AV1-i dekodlaşdırmaq üçün prosessordan istifadə edir. Batareya ömrü çox zəif ola bilər. \'Video kodeki\' ayarının \'Defolt\' olaraq təyin edilməsi tələb olunur</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Xəbərdarlıq: Batareya ömrü xeyli pisləşə bilər
+
+Yazılım AV1 dekodlaşdırılması bütün video üçün prosessordan istifadə edir:
+• Batareyanız daha sürətlə tükənəcək
+• Cihaz həddindən artıq qıza və ləngiyə bilər
+• Oxutma kəsintili ola bilər, kadrlar itə və ya donma baş verə bilər
+
+Yalnız bu problemləri qəbul edirsinizsə, bunu aktivləşdirin. Onları müşahidə etdikdə bu parametrləri söndürün"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Oynadıcı JavaScript seçimi</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">\'İstək üçün Statistikada\' saxtalaşdırmanı göstər</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

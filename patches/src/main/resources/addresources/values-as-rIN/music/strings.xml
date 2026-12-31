@@ -471,6 +471,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_enable_swipe_to_dismiss_miniplayer_summary">মিনিপ্লেয়াৰটোৰ ওপৰত তললৈ সোয়াইপ কৰি ইয়াক আঁতৰাব দিয়ে</string>
   <!-- layout.buttons.navigation.navigationBarPatch -->
   <!-- 'Home' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <string name="morphe_music_back_action_title">এটাৰ পৰা উভতি যোৱা</string>
+  <string name="morphe_music_back_action_entry_close_app">এপটো বন্ধ কৰক</string>
+  <string name="morphe_music_back_action_entry_open_home_close_twice">Home খোলক, বন্ধ কৰিবলৈ দুবাৰ পিছলৈ যাওক</string>
+  <string name="morphe_music_back_action_entry_open_home_close_once">Home খোলক, বন্ধ কৰিবলৈ এবাৰ পিছলৈ যাওক</string>
   <!-- 'Home' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_hide_navigation_bar_home_button_title">মুখ্য পৃষ্ঠা বুটামটো লুকুৱাওক</string>
   <!-- 'Samples' should be translated using the same localized wording YouTube Music displays for the tab. -->
@@ -681,6 +685,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music ভিডিঅ’ শ্বটচ</string>
   <string name="morphe_music_yandex_music_video_shot_summary">যদি গানটোৰ এটা থাকে, তেন্তে Yandex Music ৰ ভিডিঅ’ শ্বট প্লেয়াৰৰ পৃষ্ঠভূমিত দেখুৱাব। সকলো দেশত উপলব্ধ নহয়</string>
   <string name="morphe_music_artwork_background_brightness_title">পৃষ্ঠভূমি ভিডিঅ’ৰ উজ্জ্বলতা</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">তলৰ গ্ৰেডিয়েণ্ট লুকুৱাওক</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">প্লেয়াৰৰ তলৰ অংশত গ্ৰেডিয়েণ্ট অবিহনে বেকগ্ৰাউণ্ড ভিডিঅ\'টো দেখুৱাব</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music এনিমেটেড আৰ্টৱৰ্ক</string>
   <string name="morphe_music_apple_music_artwork_summary">যদি এলবামটোৰ এটা থাকে, তেন্তে প্লেয়াৰত Apple Music ৰ এনিমেটেড এলবাম আৰ্টৱৰ্ক দেখুৱাব</string>
   <string name="morphe_music_animated_artwork_priority_title">পছন্দ কৰা আৰ্টৱৰ্ক</string>
@@ -877,8 +883,10 @@ Spotify একাউণ্টক এইদৰে ব্যৱহাৰ কৰা
   <string name="morphe_music_lyrics_show_current_button_summary">হাতৰে লৰিক্সবোৰ স্ক্ৰল কৰোঁতে, এটা বুটাম দেখুৱায় যিয়ে গান গোৱা লাইনটোত পুনৰ উভতি যায়</string>
   <string name="morphe_music_lyrics_show_fullscreen_button_title">ফুলস্ক্ৰীন বুটাম দেখুৱাওক</string>
   <string name="morphe_music_lyrics_show_fullscreen_button_summary">হাতৰে লিরিকবোৰ স্ক্ৰল কৰাৰ সময়ত, লিরিকবোৰক ফুল স্ক্ৰীনলৈ সম্প্ৰসৰিত কৰা এটা বুটাম দেখুৱায়</string>
+  <string name="morphe_music_lyrics_open_fullscreen_landscape_title">লেণ্ডস্কেপত ফুলস্ক্ৰীন লৰিক্স</string>
+  <string name="morphe_music_lyrics_open_fullscreen_landscape_summary">লেণ্ডস্কেপত টেবলেটত, লৰিক্স বুটনে লৰিক্সবোৰ ফুল স্ক্ৰীনত মুদ খোলে</string>
   <string name="morphe_music_lyrics_fullscreen_landscape_cover_title">লেণ্ডস্কেপ ফুলস্ক্ৰীনত কভাৰ</string>
-  <string name="morphe_music_lyrics_fullscreen_landscape_cover_summary">ल्याণ্ডস্কেপত গীতৰ কথাৰ কাষত এলবামৰ কভাৰ দেখুৱায়; গীতৰ কথাখিনিক সম্পূৰ্ণ বহলতাৰ সুবিধা দিবলৈ ইয়াক বন্ধ কৰক। কভাৰটোৱে সৰল প্লেবেক নিয়ন্ত্ৰক হিচাপেও কাম কৰে: ট্ৰেকবোৰ স্কিপ কৰিবলৈ বাওঁফালত বা সোঁফালত সোয়াইপ কৰক, শিৰোনাম আৰু শিল্পীৰ নামটো পৰিৱৰ্তন কৰিবলৈ ওপৰলৈ বা তললৈ সোয়াইপ কৰক, প্লে বা পজ কৰিবলৈ ট্যাপ কৰক, আৰু কভাৰ ষ্টাইলবোৰ পৰিৱৰ্তন কৰিবলৈ লং-প্ৰেছ কৰক</string>
+  <string name="morphe_music_lyrics_fullscreen_landscape_cover_summary">আনুভূমিকভাৱে গীতৰ কথাৰ কাষত এলবামৰ কভাৰ দেখুৱায়; গীতৰ কথাখিনিক সম্পূৰ্ণ বহলতাৰ সুবিধা দিবলৈ ইয়াক বন্ধ কৰক। কভাৰটোৱে সৰল প্লেবেক নিয়ন্ত্ৰক হিচাপেও কাম কৰে: ট্ৰেকবোৰ স্কিপ কৰিবলৈ বাওঁফালত বা সোঁফালত সোয়াইপ কৰক, শিৰোনাম আৰু শিল্পীৰ নামটো পৰিৱৰ্তন কৰিবলৈ ওপৰলৈ বা তললৈ সোয়াইপ কৰক, প্লে বা পজ কৰিবলৈ ট্যাপ কৰক, আৰু কভাৰ ষ্টাইলবোৰ পৰিৱৰ্তন কৰিবলৈ লং-প্ৰেছ কৰক</string>
   <string name="morphe_music_lyrics_fullscreen_enter">ফুলস্ক্ৰীন লিরিকস</string>
   <string name="morphe_music_lyrics_fullscreen_exit">ফুলস্ক্ৰীনৰ পৰা ওলাই আহক</string>
   <string name="morphe_music_lyrics_allow_transliteration_title">লিপ্যন্তৰ সক্ৰিয় কৰক</string>

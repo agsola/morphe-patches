@@ -2528,10 +2528,20 @@ Settings → Playback (বা Autoplay) → Autoplay next video"</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• গুণগতমান 720p লৈ সীমিত হ\'ব পাৰে</string>
   <string name="morphe_spoof_video_streams_av1_title">\'Android VR\' / \'visionOS\' AV1 অনুমতি কৰক</string>
-  <string name="morphe_spoof_video_streams_av1_summary">\'Android VR\' / \'visionOS\' ক্লায়েন্ট ব্যৱহাৰ কৰোতে ছফ্টৱেৰ AV1 ডিকোডিং অনুমতি প্ৰদান কৰে</string>
+  <string name="morphe_spoof_video_streams_av1_summary">\'Android VR\' / \'visionOS\' ক্লায়েন্ট ব্যৱহাৰ কৰোঁতে ছফ্টৱেৰ AV1 ডিক’ডিং অনুমতি দিয়ে</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"এই ছেটিংটো সক্ৰিয় কৰিলে ছফ্টৱেৰ AV1 ডিকোডিং ব্যৱহাৰ হ'ব পাৰে।
 
 AV1 ৰ সৈতে ভিডিঅ' প্লেবেকত বাধা আহিব পাৰে বা ফ্ৰেম ড্ৰপ হ'ব পাৰে"</string>
+  <string name="morphe_allow_software_av1_decoding_title">ছফ্টৱেৰ AV1 ডিক’ডিং অনুমতি দিয়ক</string>
+  <string name="morphe_allow_software_av1_decoding_summary">যদি ডিভাইচটোত কোনো হাৰ্ডৱেৰ AV1 ডিক’ডাৰ নাথাকে তেন্তে AV1 ডিক’ড কৰিবলৈ প্ৰচেছৰ ব্যৱহাৰ কৰে। বেটাৰীৰ জীৱনকাল অতি নিম্ন হ’ব পাৰে। ইয়াৰ বাবে \'Video codec\'ক \'Default\'ত ছেট কৰিব লাগিব</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"সতৰ্কবাণী: বেটাৰীৰ লাইফ বহু বেছি কম হ'ব পাৰে
+
+ছফ্টৱেৰ AV1 ডিকোডিংয়ে গোটেই ভিডিঅ'টোৰ বাবে প্ৰচেছৰ ব্যৱহাৰ কৰে:
+• আপোনাৰ বেটাৰী সোনকালে শেষ হ'ব
+• ডিভাইচটো অতিমাত্ৰা গৰম হ'ব পাৰে আৰু স্লো হৈ পৰিব পাৰে
+• প্লেবেকে আৱছাহ হ'ব পাৰে, ফ্ৰেমে ড্রপ হ'ব পাৰে বা স্থিৰ হৈ ৰব পাৰে
+
+আপুনি এই সমস্যাবোৰ গ্ৰহণ কৰিলেইহে ইয়াক অন কৰক। যদি আপুনি এইবোৰ লক্ষ্য কৰে, তেন্তে এই ছেটিংটো অফ কৰক"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">প্লেয়াৰ JavaScript ভাৰিয়াণ্ট</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">\'Stats for nerds\'ত স্পুফিং দেখুৱাওক</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

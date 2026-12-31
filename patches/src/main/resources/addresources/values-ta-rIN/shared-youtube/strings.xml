@@ -69,12 +69,12 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_webview_dialog_title">Android System WebView</string>
   <string name="morphe_spoof_video_streams_webview_dialog_message_missing">"Android System WebView அணைக்கப்பட்டுள்ளது அல்லது நிறுவப்படவில்லை.
 
-வீடியோ பதிப்புரப்பிற்கு Android System WebView தேவை. அதை ஆன் செய்து சமீபத்திய பதிப்பிற்கு மேம்படுத்தவும்.
+வீடியோ பிளேபேக்கிற்கு Android System WebView தேவை. அதை ஆன் செய்து சமீபத்திய பதிப்பிற்கு மேம்படுத்தவும்.
 
 Android System WebView-ஐத் திறக்க சரி என்பதைக் கிளிக் செய்யவும்"</string>
   <string name="morphe_spoof_video_streams_webview_dialog_message_outdated">"Android System WebView காலாவதியாகியுள்ளது (பதிப்பு %s).
 
-Android System WebView சமீபத்திய பதிப்பிற்கு மேம்படுத்தப்படும் வரை வீடியோ பதிப்புரப்பு தோல்வியடையக்கூடும்.
+Android System WebView சமீபத்திய பதிப்பிற்கு மேம்படுத்தப்படும் வரை வீடியோ பிளேபேக் தோல்வியடையக்கூடும்.
 
 Android System WebView-ஐத் திறக்க சரி என்பதைக் கிளிக் செய்யவும்"</string>
   <string name="morphe_spoof_video_streams_webview_toast_not_installed">Android System WebView நிறுவப்படவில்லை. வீடியோ பிளேபேக்கைச் சரிசெய்ய அதை நிறுவவும்</string>
@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 
 பழைய உள்நுழைவு முறையைப் பயன்படுத்த, 'Google செயலிகளில் உள்நுழை' என்பதை முடக்கவும்"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_dialog_title">\'Android VR\'-இல் உள்நுழையவும்</string>
-  <string name="morphe_spoof_video_streams_sign_in_android_vr_dialog_not_signed_in_message">"'Android VR'-இல் உள்நுழைவது சில பயனர்களுக்குப் பதிப்புவலையில் ஏற்படும் சிக்கல்களைச் சரிசெய்யும்
+  <string name="morphe_spoof_video_streams_sign_in_android_vr_dialog_not_signed_in_message">"'Android VR'-இல் உள்நுழைவது சில பயனர்களுக்குப் பிளேபேக்கில் ஏற்படும் சிக்கல்களைச் சரிசெய்யும்
 
 உள்நுழைய, கீழே உள்ள தொடர பொத்தானை அழுத்தவும்"</string>
   <!-- "Open website" must use the same translation as microg_dialog_open_website_text -->
@@ -356,7 +356,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_submit">சமர்ப்பி</string>
   <string name="morphe_time_adjustment_step_title">நேர சரிசெய்தல் படி</string>
   <string name="morphe_toast_on_connection_error_title">இணைப்புப் பிழை எச்சரிக்கைகளைக் காட்டு</string>
-  <string name="morphe_toast_on_skip_title">தவிப்பு அறிவிப்பைக் காட்டு</string>
+  <string name="morphe_toast_on_skip_title">தவிர்ப்பு அறிவிப்பைக் காட்டு</string>
   <string name="morphe_translated_only">மொழிபெயர்க்கப்பட்டது மட்டும்</string>
   <string name="morphe_translating">மொழிபெயர்க்கப்படுகிறது…</string>
   <string name="morphe_translation_language_title">மொழிபெயர்ப்பு மொழி</string>

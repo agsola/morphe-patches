@@ -2651,11 +2651,21 @@ Pokud si všimnete těchto problémů, vypněte toto nastavení"</string>
   <string name="morphe_spoof_video_streams_about_sign_in_to_vr_required">• Je vyžadováno přihlášení k Android VR</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• Kvalita může být omezena na 720p</string>
-  <string name="morphe_spoof_video_streams_av1_title">Povolit AV1 pro „Android VR“ / „visionOS“</string>
-  <string name="morphe_spoof_video_streams_av1_summary">Povolí softwarové AV1 dekódování při použití klienta „Android VR“ / „visionOS“</string>
+  <string name="morphe_spoof_video_streams_av1_title">Povolit AV1 pro \"Android VR\" / \"visionOS\"</string>
+  <string name="morphe_spoof_video_streams_av1_summary">Umožňuje softwarové AV1 dekódování při použití klienta \"Android VR\" / \"visionOS\"</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Povolení tohoto nastavení může využívat softwarové dekódování AV1.
 
 Přehrávání videa s AV1 se může sekat nebo můžou vypadávat snímky"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Povolit softwarové AV1 dekódování</string>
+  <string name="morphe_allow_software_av1_decoding_summary">K dekódování AV1 využívá procesor, pokud zařízení nemá hardwarový AV1 dekodér. Výdrž baterie může být velmi nízká. Vyžaduje nastavení \"Video codec\" na \"Default\"</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Varování: Výdrž baterie může být výrazně horší
+
+Softwarové dekódování AV1 využívá procesor pro celé video:
+• Baterie se bude vybíjet rychleji
+• Zařízení se může přehřát a zpomalit
+• Přehrávání může škubat, vynechávat snímky nebo zamrzat
+
+Zapněte tuto možnost pouze v případě, že s těmito problémy souhlasíte. Pokud je zaznamenáte, tuto funkci vypněte"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Varianta JavaScript pro přehrávač</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Zobrazit spoofing v \'Statistiky pro nadšence\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

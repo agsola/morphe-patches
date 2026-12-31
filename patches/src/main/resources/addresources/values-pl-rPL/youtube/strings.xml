@@ -2655,6 +2655,16 @@ Lista jest pobierana z GitHuba, a filmy są filtrowane na Twoim urządzeniu"</st
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Włączenie tej opcji może wymusić programowe dekodowanie AV1.
 
 Odtwarzanie filmu z użyciem AV1 może powodować zacinanie się lub gubienie klatek"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Zezwalaj na programowe dekodowanie AV1</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Używa procesora do dekodowania AV1, jeśli urządzenie nie ma sprzętowego dekodera AV1. Czas pracy na baterii może być bardzo słaby. Wymaga ustawienia opcji \"Kodek filmu\" na \"Domyślny\"</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Ostrzeżenie: Czas pracy na baterii może być znacznie gorszy
+
+​Programowe dekodowanie AV1 wykorzystuje procesor przez cały czas trwania filmu:
+• Bateria będzie się rozładowywać szybciej
+• Urządzenie może się przegrzewać i zwalniać
+• Odtwarzanie może się zacinać, gubić klatki lub zawieszać
+
+​Włącz to tylko wtedy, gdy akceptujesz te problemy. Jeśli je zauważysz, wyłącz to ustawienie"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Wariant skryptu JS odtwarzacza</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Pokaż fałszowanie w \"Statystyki dla nerdów\"</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

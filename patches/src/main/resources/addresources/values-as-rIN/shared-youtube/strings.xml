@@ -546,7 +546,7 @@ AI-ক চুটি কোডৰ বাবে কওক, অথবা কোড�
   <string name="morphe_show_settings_button_title">ছেটিংছ বুটামটো দেখুৱাওক</string>
   <string name="morphe_show_video_effect_menu_title">ভিডিঅ’ এফেক্ট মেনু দেখুৱাওক</string>
   <string name="morphe_submit">দাখিল কৰক</string>
-  <string name="morphe_time_adjustment_step_title">সময় समायোজন পদক্ষেপ</string>
+  <string name="morphe_time_adjustment_step_title">সময় সামঞ্জস্য পদক্ষেপ</string>
   <string name="morphe_toast_on_connection_error_title">সংযোগৰ ত্ৰুটিৰ সতৰ্কবাণী দেখুৱাওক</string>
   <string name="morphe_toast_on_skip_title">স্কিপ নোটিফিকেচন দেখুৱাওক</string>
   <string name="morphe_translated_only">কেৱল অনুবাদিত</string>

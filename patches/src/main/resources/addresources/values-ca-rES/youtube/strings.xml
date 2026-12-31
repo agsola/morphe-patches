@@ -2651,11 +2651,21 @@ Si nota aquests problemes, desactivi aquest ajust"</string>
   <string name="morphe_spoof_video_streams_about_sign_in_to_vr_required">• Cal iniciar sessió a Android VR</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• La qualitat pot estar limitada a 720p</string>
-  <string name="morphe_spoof_video_streams_av1_title">Permetre AV1 de \'Android VR\' / \'visionOS\'</string>
-  <string name="morphe_spoof_video_streams_av1_summary">Permet la descodificació per programari d\'AV1 quan s\'utilitza el client \'Android VR\' / \'visionOS\'</string>
-  <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Activar aquesta configuració pot utilitzar la descodificació AV1 per programari.
+  <string name="morphe_spoof_video_streams_av1_title">Permetre AV1 de \"Android VR\" / \"visionOS\"</string>
+  <string name="morphe_spoof_video_streams_av1_summary">Permet la descodificació per programari AV1 quan s\'utilitza el client \'Android VR\' / \'visionOS\'</string>
+  <string name="morphe_spoof_video_streams_av1_user_dialog_message">"L'activació d'aquest ajust pot utilitzar la descodificació per programari AV1.
 
-La reproducció de vídeos amb AV1 pot tenir talls o pèrdues de fotogrames"</string>
+La reproducció de vídeo amb AV1 pot tenir talls o pèrdua de fotogrames"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Permetre la descodificació per programari AV1</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Utilitza el processador per descodificar AV1 si el dispositiu no té un descodificador AV1 per maquinari. La durada de la bateria pot ser molt baixa. Requereix que el \'Codec de vídeo\' estigui configurat com a \'Per defecte\'</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Avís: la durada de la bateria pot ser molt inferior
+
+La descodificació per programari d'AV1 utilitza el processador per a tot el vídeo:
+• La bateria s'esgotarà més ràpidament
+• El dispositiu pot sobreescalfar i anar més lent
+• La reproducció pot tenir salts, pèrdues de fotogrames o congelar-se
+
+Activeu aquesta opció només si accepteu aquests problemes. Si els noteu, desactiveu aquest ajust"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Variant de JavaScript del reproductor</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Mostrar la simulació a \'Estadístiques per a experts\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

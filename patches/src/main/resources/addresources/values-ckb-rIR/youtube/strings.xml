@@ -2652,11 +2652,21 @@ Discovery تەنها IDی ڤیدیۆکە دەنێرێت، نەک کوکییەک�
   <string name="morphe_spoof_video_streams_about_sign_in_to_vr_required">• چوونەژوورەوە بۆ Android VR پێویستە</string>
   <!-- Quality refers to video quality -->
   <string name="morphe_spoof_video_streams_about_720p_max">• ڕەنگە کوالێتییەکە بە 720p سنووردار بکرێت</string>
-  <string name="morphe_spoof_video_streams_av1_title">ڕێگە بدە بە AV1 بۆ \'Android VR\' / \'visionOS\'</string>
+  <string name="morphe_spoof_video_streams_av1_title">ڕێگەبدە بە AV1 بۆ \'Android VR\' / \'visionOS\'</string>
   <string name="morphe_spoof_video_streams_av1_summary">ڕێگە بە دیکۆدکردنی نەرمەکاڵی AV1 دەدات کاتێک کلایانتی \'Android VR\' / \'visionOS\' بەکاردەهێنرێت</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"چالاککردنی ئەم ڕێکخستنە ڕەنگە دیکۆدکردنی نەرمەکاڵای AV1 بەکاربهێنێت.
 
 لێدانی ڤیدیۆ بە AV1 ڕەنگە لەرزین یان لەدەستدانی فریم ڕووبدات"</string>
+  <string name="morphe_allow_software_av1_decoding_title">ڕێگە بدە بە دیکۆدکردنی نەرمەکاڵی AV1</string>
+  <string name="morphe_allow_software_av1_decoding_summary">پڕۆسێسەر بەکاردەهێنێت بۆ دیکۆدکردنی AV1 ئەگەر ئامێرەکە هیچ دیکۆدەرێکی ڕەقەکاڵی AV1ی نەبێت. تەمەنی باتری ڕەنگە زۆر خراپ بێت. پێویستە \'Video codec\' لەسەر \'Default\' دابنرێت</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"ئاگاداری: تەمەنی باتری ڕەنگە زۆر خراپتر بێت
+
+دیکۆدکردنی سۆفتوێری AV1 پرۆسێسەر بەکاردەهێنێت بۆ تەواوی ڤیدیۆکە:
+• باترییەکەت خێراتر دەکوژێتەوە
+• ئامێرەکە ڕەنگە گەرم بێت و خاو بێتەوە
+• لێدانەوە ڕەنگە بپچڕێت، فریمەکانی بنەبڕێت یان ڕاوەستێت
+
+تەنها ئەمە چالاک بکە ئەگەر ئەم کێشانە قبوڵ دەکەیت. ئەگەر تێبینییان کرد، ئەم ڕێکخستنە بکوژێنەوە"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">وەشانی JavaScript ی لێدەر</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">پیشاندانی فێڵکردن لە \'Stats for nerds\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

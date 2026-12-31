@@ -2656,6 +2656,16 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"Увімкнення цього налаштування може призвести до використання програмного декодування AV1.
 
 Відтворення відео з AV1 може заїкатися або мати пропуски кадрів"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Дозволити програмне декодування AV1</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Використовує процесор для декодування AV1, якщо пристрій не має апаратного декодера AV1. Час роботи від батареї може бути дуже низьким. Вимагає встановлення \"Відеокодека\" на \"За замовчуванням\"</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Попередження: час роботи від батареї може бути значно меншим
+
+Програмне декодування AV1 використовує процесор для всього відео:
+• батарея розряджатиметься швидше
+• пристрій може перегрітися та працювати повільніше
+• відтворення може бути переривчастим, з пропусками кадрів або зависаннями
+
+Увімкніть цю функцію лише в тому випадку, якщо ви погоджуєтеся з цими проблемами. Якщо ви помітите їх, вимкніть це налаштування"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Варіант JavaScript плеєра</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Показувати підміну в \"Статистиці для сисадмінів\"</string>
   <!-- misc.whitelist.channelWhitelistPatch -->

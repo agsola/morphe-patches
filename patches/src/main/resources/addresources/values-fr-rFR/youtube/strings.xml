@@ -2006,7 +2006,7 @@ Pour afficher le menu 'Piste audio', changez 'Falsifier les flux vidéo' et sél
   <string name="morphe_miniplayer_docked_summary">Ancre le mini-lecteur à la barre de navigation et aux côtés de l\'écran, au lieu de le laisser flotter au-dessus de ceux-ci</string>
   <string name="morphe_miniplayer_glass_summary">Affiche le mini-lecteur sous forme de verre translucide aux coins arrondis, comme la barre de navigation en verre. Nécessite la barre de navigation en verre</string>
   <string name="morphe_miniplayer_tab_glass_title">Onglet du mini-lecteur masqué</string>
-  <string name="morphe_miniplayer_tab_glass_summary">L\'onglet affiché lorsque le mini-lecteur est masqué sur le côté de l\'écran s\'affiche avec un effet verre par-dessus la page. Nécessite Android 12 ou version ultérieure</string>
+  <string name="morphe_miniplayer_tab_glass_summary">L\'onglet affiché lorsque le mini-lecteur est masqué sur le côté de l\'écran s\'affiche avec un effet de verre par-dessus la page. Nécessite Android 12 ou version ultérieure</string>
   <string name="morphe_miniplayer_hide_overlay_buttons_title">Masquer l\'overlay des boutons</string>
   <string name="morphe_miniplayer_hide_title_title">Masquer le titre et la chaîne</string>
   <string name="morphe_miniplayer_not_available_title">Mini-lecteurs supplémentaires</string>
@@ -2303,7 +2303,7 @@ Pour afficher le menu 'Piste audio', changez 'Falsifier les flux vidéo' et sél
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Déplace le lecteur vidéo en mode portrait sous la découpe de l\'écran lorsque la barre d\'état est masquée, laissant une bande vide en haut. Désactivez cela pour permettre à la vidéo de remplir l\'écran derrière la découpe</string>
   <!-- layout.refresh.glassRefreshIndicatorPatch -->
   <string name="morphe_refresh_indicator_glass_title">Indicateur d\'actualisation</string>
-  <string name="morphe_refresh_indicator_glass_summary">Le cercle affiché lorsqu\'un flux est tiré vers le bas pour l\'actualiser est affiché avec un effet verre par-dessus le flux. Nécessite Android 12 ou version ultérieure</string>
+  <string name="morphe_refresh_indicator_glass_summary">Le cercle affiché lorsqu\'un flux est tiré vers le bas pour l\'actualiser est affiché avec un effet de verre par-dessus le flux. Nécessite Android 12 ou version ultérieure</string>
   <!-- layout.topbar.glassTopBarPatch -->
   <string name="morphe_glass_top_bar_screen_title">Barre supérieure</string>
   <string name="morphe_top_bar_glass_title">Barre supérieure en verre</string>
@@ -2658,6 +2658,16 @@ Si vous constatez ces problèmes, désactivez ce paramètre"</string>
   <string name="morphe_spoof_video_streams_av1_user_dialog_message">"L'activation de ce paramètre peut utiliser le décodage logiciel AV1.
 
 La lecture de vidéos en AV1 peut présenter des saccades ou des pertes d'images"</string>
+  <string name="morphe_allow_software_av1_decoding_title">Autoriser le décodage logiciel AV1</string>
+  <string name="morphe_allow_software_av1_decoding_summary">Utilise le processeur pour décoder le format AV1 si l\'appareil ne dispose pas de décodeur matériel AV1. L\'autonomie de la batterie peut être fortement réduite. Nécessite que \'Codec vidéo\' soit défini sur \'Par défaut\'</string>
+  <string name="morphe_allow_software_av1_decoding_user_dialog_message">"Attention : l’autonomie de la batterie peut être considérablement réduite
+
+Le décodage logiciel AV1 utilise le processeur pendant toute la durée de la vidéo :
+• Votre batterie se déchargera plus rapidement
+• Votre appareil risque de surchauffer et de ralentir
+• La lecture peut saccader, perdre des images ou se bloquer
+
+Activez cette option uniquement si vous acceptez ces inconvénients. Si vous constatez l'un de ces problèmes, désactivez ce paramètre"</string>
   <string name="morphe_spoof_video_streams_player_js_variant_title">Variante JavaScript du lecteur</string>
   <string name="morphe_spoof_video_streams_stats_for_nerds_title">Afficher la falsification dans les \'Statistiques avancées\'</string>
   <!-- misc.whitelist.channelWhitelistPatch -->
@@ -3060,9 +3070,9 @@ La voix en direct ne fonctionne que directement ou avec un serveur personnalisé
   <string name="morphe_vot_yandex_sign_in_again">Reconnectez-vous à Yandex pour utiliser la voix en direct</string>
   <string name="morphe_vot_yandex_sign_in_failed">Impossible de se connecter à Yandex</string>
   <string name="morphe_vot_yandex_source_language_title">Langue source Yandex</string>
-  <string name="morphe_vot_yandex_source_language_summary">Langue à traduire depuis si une vidéo comporte plusieurs langues. \'Automatique\' est utilisé pour les vidéos sans sous-titres dans cette langue</string>
+  <string name="morphe_vot_yandex_source_language_summary">Langue à traduire depuis si une vidéo comporte plusieurs langues. \'Auto\' est utilisé pour les vidéos sans sous-titres dans cette langue</string>
   <!-- The placeholder is the name of a language, such as English. -->
-  <string name="morphe_vot_yandex_source_language_missing">Cette vidéo ne comporte pas de sous-titres dans la langue source (%s), utilisation du mode \'Automatique\'</string>
+  <string name="morphe_vot_yandex_source_language_missing">Cette vidéo ne comporte pas de sous-titres dans la langue source (%s), utilisation du mode \'Auto\'</string>
   <string name="morphe_vot_yandex_token_title">Entrez le jeton</string>
   <string name="morphe_vot_yandex_token_message">"Utilisez ceci si la page de connexion ne fonctionne pas. Collez le jeton Yandex de Traduction en voix off, par ex. depuis son extension de navigateur ou l'adresse de la page qui contient ce jeton.
 
